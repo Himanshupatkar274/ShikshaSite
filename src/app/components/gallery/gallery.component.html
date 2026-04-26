@@ -1,0 +1,39 @@
+<!-- Gallery Section -->
+<section class="py-24 max-w-7xl mx-auto px-8" id="gallery">
+<div class="text-center mb-12">
+<h2 class="font-h2 text-primary mb-4">Campus Life Gallery</h2>
+<div class="flex flex-wrap justify-center gap-4 mt-8">
+<button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold shadow-md">All</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-6 py-2 rounded-full text-sm font-bold hover:border-secondary transition-all">Sports</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-6 py-2 rounded-full text-sm font-bold hover:border-secondary transition-all">Cultural</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-6 py-2 rounded-full text-sm font-bold hover:border-secondary transition-all">Academics</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-6 py-2 rounded-full text-sm font-bold hover:border-secondary transition-all">Lab</button>
+</div>
+</div>
+<div class="masonry-grid">
+<div class="relative overflow-hidden rounded-2xl group masonry-item-tall">
+<img alt="Students socializing" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" [src]="env.images.gallery1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-bold">Campus Recreation</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<img alt="Sports day" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" [src]="env.images.gallery2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-bold">Annual Athletics</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group masonry-item-wide">
+<img alt="Library" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" [src]="env.images.gallery3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-bold">The Great Library</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<img alt="Computer lab" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" [src]="env.images.gallery4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-bold">Tech Hub</span>
+</div>
+</div>
+</div>
+</section>

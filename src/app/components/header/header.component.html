@@ -1,0 +1,36 @@
+<!-- Sticky Top Info Bar -->
+<div class="bg-primary-container text-white py-2 px-8 hidden md:block">
+<div class="max-w-7xl mx-auto flex justify-between items-center text-caption font-label-md">
+<div class="flex gap-6">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">call</span> {{ env.contactPhone }}</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">mail</span> {{ env.contactEmail }}</span>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">potted_plant</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">public</span>
+</div>
+</div>
+</div>
+<!-- Header / Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+<nav class="flex items-center justify-between px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-slate-900 uppercase">
+                {{ env.schoolName }}
+            </div>
+<div class="hidden lg:flex items-center gap-8 font-['Inter'] text-sm tracking-wide">
+<a class="text-green-600 font-bold border-b-2 border-green-600 pb-1" routerLink="/" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1" [routerLinkActiveOptions]="{exact: true}">Home</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/about" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">About</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/academics" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Academics</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/admissions" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Admissions</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/gallery" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Gallery</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/events" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Events</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/faculty" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Faculty</a>
+<a class="text-slate-600 hover:text-green-600 transition-colors" routerLink="/contact" routerLinkActive="text-green-600 font-bold border-b-2 border-green-600 pb-1">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 text-slate-600 hover:bg-slate-50 rounded-md transition-all">search</button>
+<button class="bg-secondary text-white px-6 py-2 rounded-lg font-label-md active:scale-95 transition-transform">Apply Now</button>
+</div>
+</nav>
+</header>

@@ -1,0 +1,46 @@
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-slate-900/60 z-10"></div>
+<img alt="School Main Campus" class="absolute inset-0 w-full h-full object-cover" [src]="env.images.heroBg"/>
+<div class="relative z-20 text-center px-4 max-w-4xl">
+<h1 class="font-h1 text-white mb-6 drop-shadow-lg uppercase tracking-tight">Shaping Tomorrow's Leaders Today</h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-2xl mx-auto">A legacy of excellence in education, fostering innovation, character, and global citizenship in every student since 1999.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-secondary hover:bg-on-secondary-container text-white px-8 py-4 rounded-xl font-label-md transition-all shadow-lg flex items-center justify-center gap-2">
+                    Explore Admissions <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button (click)="openTour()" class="bg-white/10 backdrop-blur-md border border-white/30 hover:bg-white/20 text-white px-8 py-4 rounded-xl font-label-md transition-all flex items-center justify-center gap-2">
+                    Take a Virtual Tour <span class="material-symbols-outlined">videocam</span>
+</button>
+</div>
+</div>
+</section>
+
+<!-- Virtual Tour Modal -->
+<div *ngIf="isTourOpen" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-sm" (click)="closeTour()">
+  <div class="relative w-full max-w-3xl aspect-video px-4" (click)="$event.stopPropagation()">
+    <!-- Close Button -->
+    <button (click)="closeTour()" class="absolute top-4 right-8 bg-black/50 p-2 rounded-full text-white hover:bg-secondary hover:text-white transition-all z-10 shadow-lg">
+      <span class="material-symbols-outlined text-[24px] block">close</span>
+    </button>
+    
+    <!-- Image -->
+    <img [src]="tourImages[currentTourIndex]" class="w-full h-full object-cover rounded-2xl shadow-2xl" alt="Virtual Tour">
+    
+    <!-- Navigation -->
+    <button (click)="prevImage($event)" class="absolute left-8 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-secondary text-white p-3 rounded-full backdrop-blur-md transition-all">
+      <span class="material-symbols-outlined">chevron_left</span>
+    </button>
+    <button (click)="nextImage($event)" class="absolute right-8 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-secondary text-white p-3 rounded-full backdrop-blur-md transition-all">
+      <span class="material-symbols-outlined">chevron_right</span>
+    </button>
+
+    <!-- Indicators -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-2">
+      <div *ngFor="let img of tourImages; let i = index" 
+           class="w-2.5 h-2.5 rounded-full transition-all"
+           [ngClass]="i === currentTourIndex ? 'bg-secondary w-8' : 'bg-white/50'">
+      </div>
+    </div>
+  </div>
+</div>

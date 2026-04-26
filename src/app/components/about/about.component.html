@@ -1,0 +1,39 @@
+<!-- About Us -->
+<section class="py-24 px-8 max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center" id="about">
+<div class="grid grid-cols-2 gap-4 relative">
+<div class="pt-12">
+<img alt="Students studying" class="rounded-2xl shadow-xl w-full aspect-square object-cover" [src]="env.images.about1"/>
+</div>
+<div>
+<img alt="Classroom setting" class="rounded-2xl shadow-xl w-full aspect-[4/5] object-cover" [src]="env.images.about2"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-secondary p-8 rounded-2xl shadow-2xl text-white hidden lg:block">
+<span class="text-h2 block">25+</span>
+<span class="text-caption uppercase tracking-widest font-bold">Years of Excellence</span>
+</div>
+</div>
+<div>
+<span class="text-secondary font-bold uppercase tracking-widest text-caption block mb-4">Welcome to Greenfield</span>
+<h2 class="font-h2 text-primary mb-6">Nurturing Excellence Since 1999</h2>
+<p class="font-body-md text-on-surface-variant mb-8">At {{ env.schoolName }}, we believe in a holistic approach to education. Our mission is to empower students with knowledge, critical thinking skills, and a strong moral foundation to navigate the complexities of the modern world.</p>
+<div class="grid grid-cols-2 gap-8 mb-8">
+<div class="p-4 border-l-4 border-secondary bg-surface-container-low rounded-r-lg">
+<span class="text-h3 text-primary block">1200+</span>
+<span class="text-label-md text-on-surface-variant">Active Students</span>
+</div>
+<div class="p-4 border-l-4 border-secondary bg-surface-container-low rounded-r-lg">
+<span class="text-h3 text-primary block">80+</span>
+<span class="text-label-md text-on-surface-variant">Expert Faculty</span>
+</div>
+<div class="p-4 border-l-4 border-secondary bg-surface-container-low rounded-r-lg">
+<span class="text-h3 text-primary block">95%</span>
+<span class="text-label-md text-on-surface-variant">Board Results</span>
+</div>
+<div class="p-4 border-l-4 border-secondary bg-surface-container-low rounded-r-lg">
+<span class="text-h3 text-primary block">100%</span>
+<span class="text-label-md text-on-surface-variant">Placement Success</span>
+</div>
+</div>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded-xl font-label-md hover:bg-primary hover:text-white transition-all">Read Full Mission</button>
+</div>
+</section>
